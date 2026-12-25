@@ -1,0 +1,2046 @@
+[
+  {
+    "file": "images/crossing.png",
+    "width": 1672,
+    "height": 941,
+    "hash": "9ed0354725ff5dcd475be3a0eb57ef5f5a8a806c2204a31e29b3039c716ebbdc",
+    "workers": [
+      {
+        "id": "crossing-1",
+        "worker_xyxy": [
+          334,
+          362,
+          496,
+          726
+        ],
+        "head_xyxy": [
+          374,
+          362,
+          417,
+          428
+        ],
+        "helmet": "in_hand",
+        "vest": "off",
+        "evidence_indices": {
+          "in_hand": 0,
+          "bare": 1,
+          "vest_off": 2
+        },
+        "note": "Blue helmet carried by brim, burgundy shirt"
+      },
+      {
+        "id": "crossing-2",
+        "worker_xyxy": [
+          752,
+          117,
+          808,
+          280
+        ],
+        "head_xyxy": [
+          771,
+          117,
+          794,
+          144
+        ],
+        "helmet": "on_head",
+        "vest": "off",
+        "evidence_indices": {
+          "on_head": 3,
+          "vest_off": 4
+        },
+        "note": "White helmet, burgundy shirt"
+      },
+      {
+        "id": "crossing-3",
+        "worker_xyxy": [
+          1268,
+          294,
+          1390,
+          578
+        ],
+        "head_xyxy": [
+          1331,
+          294,
+          1364,
+          330
+        ],
+        "helmet": "in_hand",
+        "vest": "on",
+        "evidence_indices": {
+          "in_hand": 5,
+          "bare": 6,
+          "vest_on": 7
+        },
+        "note": "White helmet tucked under arm"
+      },
+      {
+        "id": "crossing-4",
+        "worker_xyxy": [
+          1296,
+          111,
+          1349,
+          237
+        ],
+        "head_xyxy": [
+          1321,
+          111,
+          1337,
+          129
+        ],
+        "helmet": "no_helmet",
+        "vest": "on",
+        "evidence_indices": {
+          "bare": 8,
+          "vest_on": 9
+        },
+        "note": "Distant worker with orange vest"
+      }
+    ],
+    "objects": [
+      {
+        "index": 0,
+        "label": "hardhat",
+        "box_xyxy": [
+          323,
+          553,
+          365,
+          605
+        ],
+        "worker_id": "crossing-1",
+        "role": "in_hand"
+      },
+      {
+        "index": 1,
+        "label": "no_hardhat",
+        "box_xyxy": [
+          374,
+          362,
+          417,
+          428
+        ],
+        "worker_id": "crossing-1",
+        "role": "bare"
+      },
+      {
+        "index": 2,
+        "label": "no_vest",
+        "box_xyxy": [
+          362,
+          408,
+          455,
+          538
+        ],
+        "worker_id": "crossing-1",
+        "role": "vest_off"
+      },
+      {
+        "index": 3,
+        "label": "hardhat",
+        "box_xyxy": [
+          771,
+          117,
+          794,
+          134
+        ],
+        "worker_id": "crossing-2",
+        "role": "on_head"
+      },
+      {
+        "index": 4,
+        "label": "no_vest",
+        "box_xyxy": [
+          760,
+          143,
+          799,
+          201
+        ],
+        "worker_id": "crossing-2",
+        "role": "vest_off"
+      },
+      {
+        "index": 5,
+        "label": "hardhat",
+        "box_xyxy": [
+          1280,
+          370,
+          1309,
+          412
+        ],
+        "worker_id": "crossing-3",
+        "role": "in_hand"
+      },
+      {
+        "index": 6,
+        "label": "no_hardhat",
+        "box_xyxy": [
+          1331,
+          294,
+          1364,
+          330
+        ],
+        "worker_id": "crossing-3",
+        "role": "bare"
+      },
+      {
+        "index": 7,
+        "label": "vest",
+        "box_xyxy": [
+          1296,
+          332,
+          1378,
+          439
+        ],
+        "worker_id": "crossing-3",
+        "role": "vest_on"
+      },
+      {
+        "index": 8,
+        "label": "no_hardhat",
+        "box_xyxy": [
+          1321,
+          111,
+          1337,
+          129
+        ],
+        "worker_id": "crossing-4",
+        "role": "bare"
+      },
+      {
+        "index": 9,
+        "label": "vest",
+        "box_xyxy": [
+          1307,
+          128,
+          1344,
+          175
+        ],
+        "worker_id": "crossing-4",
+        "role": "vest_on"
+      }
+    ]
+  },
+  {
+    "file": "images/steel.png",
+    "width": 1672,
+    "height": 941,
+    "hash": "c685dee05c772512ff8d9588dbc7dbdd5ff3de43c46a2ababb8a42182b3ad53e",
+    "workers": [
+      {
+        "id": "steel-1",
+        "worker_xyxy": [
+          226,
+          265,
+          286,
+          375
+        ],
+        "head_xyxy": [
+          263,
+          265,
+          278,
+          283
+        ],
+        "helmet": "on_head",
+        "vest": "on",
+        "evidence_indices": {
+          "on_head": 0,
+          "vest_on": 1
+        },
+        "note": "Distant blue shell by pipes, deeply bent"
+      },
+      {
+        "id": "steel-2",
+        "worker_xyxy": [
+          287,
+          250,
+          349,
+          363
+        ],
+        "head_xyxy": [
+          287,
+          250,
+          308,
+          273
+        ],
+        "helmet": "on_head",
+        "vest": "on",
+        "evidence_indices": {
+          "on_head": 2,
+          "vest_on": 3
+        },
+        "note": "Yellow vest over burgundy uniform"
+      },
+      {
+        "id": "steel-3",
+        "worker_xyxy": [
+          556,
+          379,
+          593,
+          548
+        ],
+        "head_xyxy": [
+          563,
+          379,
+          591,
+          411
+        ],
+        "helmet": "on_head",
+        "vest": "off",
+        "evidence_indices": {
+          "on_head": 4,
+          "vest_off": 5
+        },
+        "note": "Burgundy polo profile"
+      },
+      {
+        "id": "steel-4",
+        "worker_xyxy": [
+          591,
+          399,
+          666,
+          577
+        ],
+        "head_xyxy": [
+          618,
+          399,
+          644,
+          428
+        ],
+        "helmet": "on_head",
+        "vest": "off",
+        "evidence_indices": {
+          "on_head": 6,
+          "vest_off": 7
+        },
+        "note": "Burgundy polo back"
+      },
+      {
+        "id": "steel-5",
+        "worker_xyxy": [
+          682,
+          374,
+          741,
+          537
+        ],
+        "head_xyxy": [
+          695,
+          374,
+          723,
+          404
+        ],
+        "helmet": "on_head",
+        "vest": "off",
+        "evidence_indices": {
+          "on_head": 8,
+          "vest_off": 9
+        },
+        "note": "Burgundy polo with papers"
+      }
+    ],
+    "objects": [
+      {
+        "index": 0,
+        "label": "hardhat",
+        "box_xyxy": [
+          263,
+          265,
+          278,
+          282
+        ],
+        "worker_id": "steel-1",
+        "role": "on_head"
+      },
+      {
+        "index": 1,
+        "label": "vest",
+        "box_xyxy": [
+          227,
+          273,
+          274,
+          318
+        ],
+        "worker_id": "steel-1",
+        "role": "vest_on"
+      },
+      {
+        "index": 2,
+        "label": "hardhat",
+        "box_xyxy": [
+          287,
+          250,
+          306,
+          269
+        ],
+        "worker_id": "steel-2",
+        "role": "on_head"
+      },
+      {
+        "index": 3,
+        "label": "vest",
+        "box_xyxy": [
+          305,
+          260,
+          347,
+          308
+        ],
+        "worker_id": "steel-2",
+        "role": "vest_on"
+      },
+      {
+        "index": 4,
+        "label": "hardhat",
+        "box_xyxy": [
+          563,
+          379,
+          591,
+          399
+        ],
+        "worker_id": "steel-3",
+        "role": "on_head"
+      },
+      {
+        "index": 5,
+        "label": "no_vest",
+        "box_xyxy": [
+          556,
+          405,
+          588,
+          459
+        ],
+        "worker_id": "steel-3",
+        "role": "vest_off"
+      },
+      {
+        "index": 6,
+        "label": "hardhat",
+        "box_xyxy": [
+          618,
+          399,
+          644,
+          417
+        ],
+        "worker_id": "steel-4",
+        "role": "on_head"
+      },
+      {
+        "index": 7,
+        "label": "no_vest",
+        "box_xyxy": [
+          603,
+          427,
+          656,
+          481
+        ],
+        "worker_id": "steel-4",
+        "role": "vest_off"
+      },
+      {
+        "index": 8,
+        "label": "hardhat",
+        "box_xyxy": [
+          695,
+          374,
+          723,
+          393
+        ],
+        "worker_id": "steel-5",
+        "role": "on_head"
+      },
+      {
+        "index": 9,
+        "label": "no_vest",
+        "box_xyxy": [
+          701,
+          397,
+          736,
+          451
+        ],
+        "worker_id": "steel-5",
+        "role": "vest_off"
+      }
+    ]
+  },
+  {
+    "file": "images/dispatch.png",
+    "width": 1672,
+    "height": 941,
+    "hash": "c3d342c786725ec284dcce520663012d9c6b2ef6099cbfda97f9d270a5d0405b",
+    "workers": [
+      {
+        "id": "dispatch-1",
+        "worker_xyxy": [
+          239,
+          257,
+          307,
+          316
+        ],
+        "head_xyxy": null,
+        "helmet": "unknown",
+        "vest": "on",
+        "evidence_indices": {
+          "vest_on": 0
+        },
+        "note": "Vest between post and bin, head out of view"
+      },
+      {
+        "id": "dispatch-2",
+        "worker_xyxy": [
+          628,
+          199,
+          715,
+          244
+        ],
+        "head_xyxy": null,
+        "helmet": "unknown",
+        "vest": "on",
+        "evidence_indices": {
+          "vest_on": 1
+        },
+        "note": "Vest behind tall bin, head out of view"
+      },
+      {
+        "id": "dispatch-3",
+        "worker_xyxy": [
+          881,
+          105,
+          951,
+          225
+        ],
+        "head_xyxy": [
+          903,
+          105,
+          930,
+          133
+        ],
+        "helmet": "no_helmet",
+        "vest": "on",
+        "evidence_indices": {
+          "bare": 2,
+          "vest_on": 3
+        },
+        "note": "Side view, baseball cap"
+      },
+      {
+        "id": "dispatch-4",
+        "worker_xyxy": [
+          1140,
+          142,
+          1219,
+          312
+        ],
+        "head_xyxy": [
+          1167,
+          142,
+          1191,
+          165
+        ],
+        "helmet": "no_helmet",
+        "vest": "off",
+        "evidence_indices": {
+          "bare": 4,
+          "vest_off": 5
+        },
+        "note": "Plain red polo, cap"
+      },
+      {
+        "id": "dispatch-5",
+        "worker_xyxy": [
+          1272,
+          157,
+          1341,
+          333
+        ],
+        "head_xyxy": [
+          1303,
+          157,
+          1326,
+          178
+        ],
+        "helmet": "no_helmet",
+        "vest": "off",
+        "evidence_indices": {
+          "bare": 6,
+          "vest_off": 7
+        },
+        "note": "Plain orange cotton shirt, cap"
+      }
+    ],
+    "objects": [
+      {
+        "index": 0,
+        "label": "vest",
+        "box_xyxy": [
+          239,
+          257,
+          300,
+          296
+        ],
+        "worker_id": "dispatch-1",
+        "role": "vest_on"
+      },
+      {
+        "index": 1,
+        "label": "vest",
+        "box_xyxy": [
+          640,
+          199,
+          704,
+          241
+        ],
+        "worker_id": "dispatch-2",
+        "role": "vest_on"
+      },
+      {
+        "index": 2,
+        "label": "no_hardhat",
+        "box_xyxy": [
+          903,
+          105,
+          930,
+          133
+        ],
+        "worker_id": "dispatch-3",
+        "role": "bare"
+      },
+      {
+        "index": 3,
+        "label": "vest",
+        "box_xyxy": [
+          914,
+          124,
+          950,
+          184
+        ],
+        "worker_id": "dispatch-3",
+        "role": "vest_on"
+      },
+      {
+        "index": 4,
+        "label": "no_hardhat",
+        "box_xyxy": [
+          1167,
+          142,
+          1191,
+          165
+        ],
+        "worker_id": "dispatch-4",
+        "role": "bare"
+      },
+      {
+        "index": 5,
+        "label": "no_vest",
+        "box_xyxy": [
+          1146,
+          160,
+          1199,
+          226
+        ],
+        "worker_id": "dispatch-4",
+        "role": "vest_off"
+      },
+      {
+        "index": 6,
+        "label": "no_hardhat",
+        "box_xyxy": [
+          1303,
+          157,
+          1326,
+          178
+        ],
+        "worker_id": "dispatch-5",
+        "role": "bare"
+      },
+      {
+        "index": 7,
+        "label": "no_vest",
+        "box_xyxy": [
+          1288,
+          174,
+          1337,
+          235
+        ],
+        "worker_id": "dispatch-5",
+        "role": "vest_off"
+      }
+    ]
+  },
+  {
+    "file": "images/cartons.png",
+    "width": 1672,
+    "height": 941,
+    "hash": "2a510a93328d32b9d200af293b3b19c88fd22b5362261c65e1915da9602939d8",
+    "workers": [
+      {
+        "id": "cartons-1",
+        "worker_xyxy": [
+          350,
+          363,
+          561,
+          807
+        ],
+        "head_xyxy": [
+          361,
+          363,
+          418,
+          408
+        ],
+        "helmet": "no_helmet",
+        "vest": "on",
+        "evidence_indices": {
+          "bare": 0,
+          "vest_on": 1
+        },
+        "note": "Deep bend, visible hair, reaching into carton"
+      },
+      {
+        "id": "cartons-2",
+        "worker_xyxy": [
+          659,
+          128,
+          807,
+          439
+        ],
+        "head_xyxy": [
+          705,
+          128,
+          766,
+          198
+        ],
+        "helmet": "no_helmet",
+        "vest": "on",
+        "evidence_indices": {
+          "bare": 2,
+          "vest_on": 3
+        },
+        "note": "Lime vest partly hidden behind tall carton"
+      },
+      {
+        "id": "cartons-3",
+        "worker_xyxy": [
+          1075,
+          86,
+          1207,
+          254
+        ],
+        "head_xyxy": [
+          1149,
+          86,
+          1200,
+          133
+        ],
+        "helmet": "no_helmet",
+        "vest": "on",
+        "evidence_indices": {
+          "bare": 4,
+          "vest_on": 5
+        },
+        "note": "Dark baseball cap, leaning over belt"
+      },
+      {
+        "id": "cartons-4",
+        "worker_xyxy": [
+          1329,
+          193,
+          1493,
+          656
+        ],
+        "head_xyxy": [
+          1393,
+          193,
+          1453,
+          265
+        ],
+        "helmet": "no_helmet",
+        "vest": "off",
+        "evidence_indices": {
+          "bare": 6,
+          "vest_off": 7
+        },
+        "note": "Plain blue shirt"
+      }
+    ],
+    "objects": [
+      {
+        "index": 0,
+        "label": "no_hardhat",
+        "box_xyxy": [
+          361,
+          363,
+          418,
+          408
+        ],
+        "worker_id": "cartons-1",
+        "role": "bare"
+      },
+      {
+        "index": 1,
+        "label": "vest",
+        "box_xyxy": [
+          364,
+          373,
+          556,
+          520
+        ],
+        "worker_id": "cartons-1",
+        "role": "vest_on"
+      },
+      {
+        "index": 2,
+        "label": "no_hardhat",
+        "box_xyxy": [
+          705,
+          128,
+          766,
+          198
+        ],
+        "worker_id": "cartons-2",
+        "role": "bare"
+      },
+      {
+        "index": 3,
+        "label": "vest",
+        "box_xyxy": [
+          728,
+          183,
+          807,
+          344
+        ],
+        "worker_id": "cartons-2",
+        "role": "vest_on"
+      },
+      {
+        "index": 4,
+        "label": "no_hardhat",
+        "box_xyxy": [
+          1149,
+          86,
+          1200,
+          133
+        ],
+        "worker_id": "cartons-3",
+        "role": "bare"
+      },
+      {
+        "index": 5,
+        "label": "vest",
+        "box_xyxy": [
+          1080,
+          89,
+          1163,
+          194
+        ],
+        "worker_id": "cartons-3",
+        "role": "vest_on"
+      },
+      {
+        "index": 6,
+        "label": "no_hardhat",
+        "box_xyxy": [
+          1393,
+          193,
+          1453,
+          265
+        ],
+        "worker_id": "cartons-4",
+        "role": "bare"
+      },
+      {
+        "index": 7,
+        "label": "no_vest",
+        "box_xyxy": [
+          1341,
+          259,
+          1454,
+          431
+        ],
+        "worker_id": "cartons-4",
+        "role": "vest_off"
+      }
+    ]
+  },
+  {
+    "file": "images/sorting.png",
+    "width": 1672,
+    "height": 941,
+    "hash": "ed7ad29f1bf74fa8e840c7b0a31df4b0889de339ad31b04251458191e9cb22b7",
+    "workers": [
+      {
+        "id": "sorting-1",
+        "worker_xyxy": [
+          73,
+          277,
+          142,
+          393
+        ],
+        "head_xyxy": [
+          73,
+          277,
+          91,
+          291
+        ],
+        "helmet": "no_helmet",
+        "vest": "on",
+        "evidence_indices": {
+          "bare": 0,
+          "vest_on": 1
+        },
+        "note": "Bent over cage, sliver of dark hair visible"
+      },
+      {
+        "id": "sorting-2",
+        "worker_xyxy": [
+          285,
+          340,
+          349,
+          466
+        ],
+        "head_xyxy": null,
+        "helmet": "unknown",
+        "vest": "on",
+        "evidence_indices": {
+          "vest_on": 2
+        },
+        "note": "Head completely occluded behind shoulders"
+      },
+      {
+        "id": "sorting-3",
+        "worker_xyxy": [
+          490,
+          200,
+          546,
+          344
+        ],
+        "head_xyxy": [
+          507,
+          200,
+          529,
+          224
+        ],
+        "helmet": "no_helmet",
+        "vest": "on",
+        "evidence_indices": {
+          "bare": 3,
+          "vest_on": 4
+        },
+        "note": "Distant vest at belt"
+      },
+      {
+        "id": "sorting-4",
+        "worker_xyxy": [
+          908,
+          203,
+          959,
+          283
+        ],
+        "head_xyxy": [
+          917,
+          203,
+          937,
+          226
+        ],
+        "helmet": "no_helmet",
+        "vest": "on",
+        "evidence_indices": {
+          "bare": 5,
+          "vest_on": 6
+        },
+        "note": "Conveyor cuts off lower body"
+      },
+      {
+        "id": "sorting-5",
+        "worker_xyxy": [
+          1399,
+          238,
+          1462,
+          375
+        ],
+        "head_xyxy": [
+          1437,
+          238,
+          1458,
+          260
+        ],
+        "helmet": "no_helmet",
+        "vest": "off",
+        "evidence_indices": {
+          "bare": 7,
+          "vest_off": 8
+        },
+        "note": "Plain burgundy shirt on left"
+      },
+      {
+        "id": "sorting-6",
+        "worker_xyxy": [
+          1461,
+          245,
+          1526,
+          388
+        ],
+        "head_xyxy": [
+          1486,
+          245,
+          1507,
+          268
+        ],
+        "helmet": "no_helmet",
+        "vest": "off",
+        "evidence_indices": {
+          "bare": 9,
+          "vest_off": 10
+        },
+        "note": "Plain burgundy shirt on right"
+      }
+    ],
+    "objects": [
+      {
+        "index": 0,
+        "label": "no_hardhat",
+        "box_xyxy": [
+          73,
+          277,
+          91,
+          291
+        ],
+        "worker_id": "sorting-1",
+        "role": "bare"
+      },
+      {
+        "index": 1,
+        "label": "vest",
+        "box_xyxy": [
+          77,
+          279,
+          136,
+          324
+        ],
+        "worker_id": "sorting-1",
+        "role": "vest_on"
+      },
+      {
+        "index": 2,
+        "label": "vest",
+        "box_xyxy": [
+          295,
+          340,
+          345,
+          383
+        ],
+        "worker_id": "sorting-2",
+        "role": "vest_on"
+      },
+      {
+        "index": 3,
+        "label": "no_hardhat",
+        "box_xyxy": [
+          507,
+          200,
+          529,
+          224
+        ],
+        "worker_id": "sorting-3",
+        "role": "bare"
+      },
+      {
+        "index": 4,
+        "label": "vest",
+        "box_xyxy": [
+          491,
+          219,
+          525,
+          269
+        ],
+        "worker_id": "sorting-3",
+        "role": "vest_on"
+      },
+      {
+        "index": 5,
+        "label": "no_hardhat",
+        "box_xyxy": [
+          917,
+          203,
+          937,
+          226
+        ],
+        "worker_id": "sorting-4",
+        "role": "bare"
+      },
+      {
+        "index": 6,
+        "label": "vest",
+        "box_xyxy": [
+          921,
+          216,
+          958,
+          267
+        ],
+        "worker_id": "sorting-4",
+        "role": "vest_on"
+      },
+      {
+        "index": 7,
+        "label": "no_hardhat",
+        "box_xyxy": [
+          1437,
+          238,
+          1458,
+          260
+        ],
+        "worker_id": "sorting-5",
+        "role": "bare"
+      },
+      {
+        "index": 8,
+        "label": "no_vest",
+        "box_xyxy": [
+          1413,
+          253,
+          1459,
+          300
+        ],
+        "worker_id": "sorting-5",
+        "role": "vest_off"
+      },
+      {
+        "index": 9,
+        "label": "no_hardhat",
+        "box_xyxy": [
+          1486,
+          245,
+          1507,
+          268
+        ],
+        "worker_id": "sorting-6",
+        "role": "bare"
+      },
+      {
+        "index": 10,
+        "label": "no_vest",
+        "box_xyxy": [
+          1482,
+          263,
+          1522,
+          317
+        ],
+        "worker_id": "sorting-6",
+        "role": "vest_off"
+      }
+    ]
+  },
+  {
+    "file": "images/formwork.png",
+    "width": 1672,
+    "height": 941,
+    "hash": "023eb5a7d426a207dd312bfea7ab1dbc7ca1b227d9c639eb6c7c59670a144caa",
+    "workers": [
+      {
+        "id": "formwork-1",
+        "worker_xyxy": [
+          468,
+          89,
+          511,
+          186
+        ],
+        "head_xyxy": [
+          471,
+          89,
+          487,
+          110
+        ],
+        "helmet": "on_head",
+        "vest": "on",
+        "evidence_indices": {
+          "on_head": 0,
+          "vest_on": 1
+        },
+        "note": "Distant white helmet, left"
+      },
+      {
+        "id": "formwork-2",
+        "worker_xyxy": [
+          1108,
+          114,
+          1151,
+          201
+        ],
+        "head_xyxy": [
+          1132,
+          114,
+          1149,
+          135
+        ],
+        "helmet": "on_head",
+        "vest": "on",
+        "evidence_indices": {
+          "on_head": 2,
+          "vest_on": 3
+        },
+        "note": "Distant white helmet, bending over plans"
+      },
+      {
+        "id": "formwork-3",
+        "worker_xyxy": [
+          600,
+          198,
+          671,
+          342
+        ],
+        "head_xyxy": [
+          617,
+          198,
+          642,
+          227
+        ],
+        "helmet": "on_head",
+        "vest": "off",
+        "evidence_indices": {
+          "on_head": 4,
+          "vest_off": 5
+        },
+        "note": "Blue helmet, dark shirt"
+      },
+      {
+        "id": "formwork-4",
+        "worker_xyxy": [
+          1283,
+          226,
+          1341,
+          366
+        ],
+        "head_xyxy": [
+          1317,
+          226,
+          1341,
+          256
+        ],
+        "helmet": "on_head",
+        "vest": "off",
+        "evidence_indices": {
+          "on_head": 6,
+          "vest_off": 7
+        },
+        "note": "Blue helmet by rebar"
+      },
+      {
+        "id": "formwork-5",
+        "worker_xyxy": [
+          491,
+          413,
+          599,
+          524
+        ],
+        "head_xyxy": [
+          491,
+          413,
+          527,
+          448
+        ],
+        "helmet": "on_head",
+        "vest": "on",
+        "evidence_indices": {
+          "on_head": 8,
+          "vest_on": 9
+        },
+        "note": "Kneeling, white helmet"
+      },
+      {
+        "id": "formwork-6",
+        "worker_xyxy": [
+          1087,
+          365,
+          1179,
+          465
+        ],
+        "head_xyxy": [
+          1145,
+          365,
+          1175,
+          396
+        ],
+        "helmet": "on_head",
+        "vest": "on",
+        "evidence_indices": {
+          "on_head": 10,
+          "vest_on": 11
+        },
+        "note": "Kneeling in shadow with yellow helmet"
+      },
+      {
+        "id": "formwork-7",
+        "worker_xyxy": [
+          989,
+          688,
+          1116,
+          827
+        ],
+        "head_xyxy": [
+          991,
+          688,
+          1039,
+          735
+        ],
+        "helmet": "on_head",
+        "vest": "on",
+        "evidence_indices": {
+          "on_head": 12,
+          "vest_on": 13
+        },
+        "note": "Kneeling by boards with yellow helmet"
+      }
+    ],
+    "objects": [
+      {
+        "index": 0,
+        "label": "hardhat",
+        "box_xyxy": [
+          471,
+          89,
+          486,
+          103
+        ],
+        "worker_id": "formwork-1",
+        "role": "on_head"
+      },
+      {
+        "index": 1,
+        "label": "vest",
+        "box_xyxy": [
+          475,
+          103,
+          501,
+          141
+        ],
+        "worker_id": "formwork-1",
+        "role": "vest_on"
+      },
+      {
+        "index": 2,
+        "label": "hardhat",
+        "box_xyxy": [
+          1133,
+          114,
+          1149,
+          129
+        ],
+        "worker_id": "formwork-2",
+        "role": "on_head"
+      },
+      {
+        "index": 3,
+        "label": "vest",
+        "box_xyxy": [
+          1109,
+          124,
+          1139,
+          162
+        ],
+        "worker_id": "formwork-2",
+        "role": "vest_on"
+      },
+      {
+        "index": 4,
+        "label": "hardhat",
+        "box_xyxy": [
+          617,
+          198,
+          642,
+          217
+        ],
+        "worker_id": "formwork-3",
+        "role": "on_head"
+      },
+      {
+        "index": 5,
+        "label": "no_vest",
+        "box_xyxy": [
+          626,
+          221,
+          657,
+          282
+        ],
+        "worker_id": "formwork-3",
+        "role": "vest_off"
+      },
+      {
+        "index": 6,
+        "label": "hardhat",
+        "box_xyxy": [
+          1318,
+          226,
+          1341,
+          249
+        ],
+        "worker_id": "formwork-4",
+        "role": "on_head"
+      },
+      {
+        "index": 7,
+        "label": "no_vest",
+        "box_xyxy": [
+          1291,
+          242,
+          1323,
+          300
+        ],
+        "worker_id": "formwork-4",
+        "role": "vest_off"
+      },
+      {
+        "index": 8,
+        "label": "hardhat",
+        "box_xyxy": [
+          491,
+          413,
+          519,
+          446
+        ],
+        "worker_id": "formwork-5",
+        "role": "on_head"
+      },
+      {
+        "index": 9,
+        "label": "vest",
+        "box_xyxy": [
+          520,
+          424,
+          584,
+          488
+        ],
+        "worker_id": "formwork-5",
+        "role": "vest_on"
+      },
+      {
+        "index": 10,
+        "label": "hardhat",
+        "box_xyxy": [
+          1149,
+          365,
+          1174,
+          392
+        ],
+        "worker_id": "formwork-6",
+        "role": "on_head"
+      },
+      {
+        "index": 11,
+        "label": "vest",
+        "box_xyxy": [
+          1101,
+          378,
+          1154,
+          440
+        ],
+        "worker_id": "formwork-6",
+        "role": "vest_on"
+      },
+      {
+        "index": 12,
+        "label": "hardhat",
+        "box_xyxy": [
+          992,
+          688,
+          1030,
+          732
+        ],
+        "worker_id": "formwork-7",
+        "role": "on_head"
+      },
+      {
+        "index": 13,
+        "label": "vest",
+        "box_xyxy": [
+          1032,
+          700,
+          1107,
+          781
+        ],
+        "worker_id": "formwork-7",
+        "role": "vest_on"
+      }
+    ]
+  },
+  {
+    "file": "images/handover.png",
+    "width": 1672,
+    "height": 941,
+    "hash": "3629060ee33a165f39a37978bff0675b39a2a596aa39d6693eacb80844318d1a",
+    "workers": [
+      {
+        "id": "handover-1",
+        "worker_xyxy": [
+          463,
+          68,
+          585,
+          387
+        ],
+        "head_xyxy": [
+          497,
+          68,
+          545,
+          119
+        ],
+        "helmet": "on_head",
+        "vest": "off",
+        "evidence_indices": {
+          "on_head": 0,
+          "vest_off": 1
+        },
+        "note": "White helmet in doorway"
+      },
+      {
+        "id": "handover-2",
+        "worker_xyxy": [
+          671,
+          328,
+          951,
+          901
+        ],
+        "head_xyxy": [
+          793,
+          328,
+          864,
+          425
+        ],
+        "helmet": "in_hand",
+        "vest": "on",
+        "evidence_indices": {
+          "in_hand": 2,
+          "bare": 3,
+          "vest_on": 4
+        },
+        "note": "Yellow helmet carried well below bare head"
+      },
+      {
+        "id": "handover-3",
+        "worker_xyxy": [
+          1229,
+          66,
+          1339,
+          425
+        ],
+        "head_xyxy": [
+          1282,
+          66,
+          1328,
+          122
+        ],
+        "helmet": "no_helmet",
+        "vest": "on",
+        "evidence_indices": {
+          "bare": 5,
+          "vest_on": 6
+        },
+        "note": "At locker"
+      }
+    ],
+    "objects": [
+      {
+        "index": 0,
+        "label": "hardhat",
+        "box_xyxy": [
+          497,
+          68,
+          545,
+          98
+        ],
+        "worker_id": "handover-1",
+        "role": "on_head"
+      },
+      {
+        "index": 1,
+        "label": "no_vest",
+        "box_xyxy": [
+          477,
+          113,
+          551,
+          209
+        ],
+        "worker_id": "handover-1",
+        "role": "vest_off"
+      },
+      {
+        "index": 2,
+        "label": "hardhat",
+        "box_xyxy": [
+          654,
+          647,
+          723,
+          726
+        ],
+        "worker_id": "handover-2",
+        "role": "in_hand"
+      },
+      {
+        "index": 3,
+        "label": "no_hardhat",
+        "box_xyxy": [
+          793,
+          328,
+          864,
+          425
+        ],
+        "worker_id": "handover-2",
+        "role": "bare"
+      },
+      {
+        "index": 4,
+        "label": "vest",
+        "box_xyxy": [
+          739,
+          397,
+          883,
+          613
+        ],
+        "worker_id": "handover-2",
+        "role": "vest_on"
+      },
+      {
+        "index": 5,
+        "label": "no_hardhat",
+        "box_xyxy": [
+          1282,
+          66,
+          1328,
+          122
+        ],
+        "worker_id": "handover-3",
+        "role": "bare"
+      },
+      {
+        "index": 6,
+        "label": "vest",
+        "box_xyxy": [
+          1234,
+          114,
+          1324,
+          250
+        ],
+        "worker_id": "handover-3",
+        "role": "vest_on"
+      },
+      {
+        "index": 7,
+        "label": "hardhat",
+        "box_xyxy": [
+          1490,
+          445,
+          1574,
+          504
+        ],
+        "worker_id": null,
+        "role": "spare"
+      }
+    ]
+  },
+  {
+    "file": "images/bay.png",
+    "width": 1672,
+    "height": 941,
+    "hash": "2d15e7ae0ad8014623790d3b26c7a85052e4b25078e54578f340d81d2c6ca53e",
+    "workers": [
+      {
+        "id": "bay-1",
+        "worker_xyxy": [
+          314,
+          162,
+          423,
+          439
+        ],
+        "head_xyxy": [
+          346,
+          162,
+          384,
+          202
+        ],
+        "helmet": "on_head",
+        "vest": "off",
+        "evidence_indices": {
+          "on_head": 0,
+          "vest_off": 1
+        },
+        "note": "Sleeve bands on plain coveralls"
+      },
+      {
+        "id": "bay-2",
+        "worker_xyxy": [
+          402,
+          162,
+          495,
+          418
+        ],
+        "head_xyxy": [
+          409,
+          162,
+          447,
+          202
+        ],
+        "helmet": "on_head",
+        "vest": "on",
+        "evidence_indices": {
+          "on_head": 2,
+          "vest_on": 3
+        },
+        "note": "Orange vest partially behind another worker"
+      },
+      {
+        "id": "bay-3",
+        "worker_xyxy": [
+          719,
+          320,
+          887,
+          735
+        ],
+        "head_xyxy": [
+          779,
+          320,
+          831,
+          375
+        ],
+        "helmet": "in_hand",
+        "vest": "off",
+        "evidence_indices": {
+          "in_hand": 4,
+          "bare": 5,
+          "vest_off": 6
+        },
+        "note": "White hardhat dangling below hand, dark green coveralls"
+      },
+      {
+        "id": "bay-4",
+        "worker_xyxy": [
+          1186,
+          176,
+          1267,
+          413
+        ],
+        "head_xyxy": [
+          1217,
+          176,
+          1250,
+          211
+        ],
+        "helmet": "on_head",
+        "vest": "on",
+        "evidence_indices": {
+          "on_head": 7,
+          "vest_on": 8
+        },
+        "note": "Blue hardhat by truck"
+      }
+    ],
+    "objects": [
+      {
+        "index": 0,
+        "label": "hardhat",
+        "box_xyxy": [
+          346,
+          162,
+          384,
+          188
+        ],
+        "worker_id": "bay-1",
+        "role": "on_head"
+      },
+      {
+        "index": 1,
+        "label": "no_vest",
+        "box_xyxy": [
+          330,
+          201,
+          406,
+          293
+        ],
+        "worker_id": "bay-1",
+        "role": "vest_off"
+      },
+      {
+        "index": 2,
+        "label": "hardhat",
+        "box_xyxy": [
+          409,
+          162,
+          447,
+          188
+        ],
+        "worker_id": "bay-2",
+        "role": "on_head"
+      },
+      {
+        "index": 3,
+        "label": "vest",
+        "box_xyxy": [
+          407,
+          198,
+          485,
+          294
+        ],
+        "worker_id": "bay-2",
+        "role": "vest_on"
+      },
+      {
+        "index": 4,
+        "label": "hardhat",
+        "box_xyxy": [
+          859,
+          540,
+          910,
+          598
+        ],
+        "worker_id": "bay-3",
+        "role": "in_hand"
+      },
+      {
+        "index": 5,
+        "label": "no_hardhat",
+        "box_xyxy": [
+          779,
+          320,
+          831,
+          375
+        ],
+        "worker_id": "bay-3",
+        "role": "bare"
+      },
+      {
+        "index": 6,
+        "label": "no_vest",
+        "box_xyxy": [
+          749,
+          374,
+          849,
+          483
+        ],
+        "worker_id": "bay-3",
+        "role": "vest_off"
+      },
+      {
+        "index": 7,
+        "label": "hardhat",
+        "box_xyxy": [
+          1217,
+          176,
+          1250,
+          199
+        ],
+        "worker_id": "bay-4",
+        "role": "on_head"
+      },
+      {
+        "index": 8,
+        "label": "vest",
+        "box_xyxy": [
+          1187,
+          211,
+          1255,
+          296
+        ],
+        "worker_id": "bay-4",
+        "role": "vest_on"
+      }
+    ]
+  },
+  {
+    "file": "images/repair.png",
+    "width": 1672,
+    "height": 941,
+    "hash": "8b2d6c1d4d8b1e57584d7d09d7b0331dc0a4f4f4cf6004cce577df58eb66eec7",
+    "workers": [
+      {
+        "id": "repair-1",
+        "worker_xyxy": [
+          223,
+          223,
+          575,
+          492
+        ],
+        "head_xyxy": [
+          272,
+          223,
+          325,
+          279
+        ],
+        "helmet": "on_head",
+        "vest": "on",
+        "evidence_indices": {
+          "on_head": 0,
+          "vest_on": 1
+        },
+        "note": "Extreme bend over motor"
+      },
+      {
+        "id": "repair-2",
+        "worker_xyxy": [
+          477,
+          507,
+          721,
+          762
+        ],
+        "head_xyxy": [
+          513,
+          507,
+          584,
+          584
+        ],
+        "helmet": "on_head",
+        "vest": "on",
+        "evidence_indices": {
+          "on_head": 2,
+          "vest_on": 3
+        },
+        "note": "Crouching, red hardhat"
+      },
+      {
+        "id": "repair-3",
+        "worker_xyxy": [
+          754,
+          155,
+          879,
+          538
+        ],
+        "head_xyxy": [
+          798,
+          155,
+          857,
+          222
+        ],
+        "helmet": "no_helmet",
+        "vest": "off",
+        "evidence_indices": {
+          "bare": 4,
+          "vest_off": 5
+        },
+        "note": "Baseball cap and plain mustard shirt"
+      },
+      {
+        "id": "repair-4",
+        "worker_xyxy": [
+          1100,
+          93,
+          1235,
+          430
+        ],
+        "head_xyxy": [
+          1167,
+          93,
+          1207,
+          141
+        ],
+        "helmet": "no_helmet",
+        "vest": "off",
+        "evidence_indices": {
+          "bare": 6,
+          "vest_off": 7
+        },
+        "note": "Silver hair and blue coveralls"
+      }
+    ],
+    "objects": [
+      {
+        "index": 0,
+        "label": "hardhat",
+        "box_xyxy": [
+          272,
+          223,
+          323,
+          277
+        ],
+        "worker_id": "repair-1",
+        "role": "on_head"
+      },
+      {
+        "index": 1,
+        "label": "vest",
+        "box_xyxy": [
+          317,
+          227,
+          462,
+          316
+        ],
+        "worker_id": "repair-1",
+        "role": "vest_on"
+      },
+      {
+        "index": 2,
+        "label": "hardhat",
+        "box_xyxy": [
+          513,
+          507,
+          571,
+          578
+        ],
+        "worker_id": "repair-2",
+        "role": "on_head"
+      },
+      {
+        "index": 3,
+        "label": "vest",
+        "box_xyxy": [
+          560,
+          524,
+          721,
+          664
+        ],
+        "worker_id": "repair-2",
+        "role": "vest_on"
+      },
+      {
+        "index": 4,
+        "label": "no_hardhat",
+        "box_xyxy": [
+          798,
+          155,
+          857,
+          222
+        ],
+        "worker_id": "repair-3",
+        "role": "bare"
+      },
+      {
+        "index": 5,
+        "label": "no_vest",
+        "box_xyxy": [
+          766,
+          199,
+          862,
+          350
+        ],
+        "worker_id": "repair-3",
+        "role": "vest_off"
+      },
+      {
+        "index": 6,
+        "label": "no_hardhat",
+        "box_xyxy": [
+          1167,
+          93,
+          1207,
+          141
+        ],
+        "worker_id": "repair-4",
+        "role": "bare"
+      },
+      {
+        "index": 7,
+        "label": "no_vest",
+        "box_xyxy": [
+          1135,
+          138,
+          1216,
+          242
+        ],
+        "worker_id": "repair-4",
+        "role": "vest_off"
+      },
+      {
+        "index": 8,
+        "label": "hardhat",
+        "box_xyxy": [
+          1449,
+          526,
+          1544,
+          596
+        ],
+        "worker_id": null,
+        "role": "spare"
+      }
+    ]
+  }
+]

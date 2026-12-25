@@ -1,0 +1,22 @@
+Simuletic PPE Community Research and Testing Licence 1.0
+Copyright 2026 Simuletic. All rights reserved except as stated below.
+
+1. Scope
+This licence applies to Simuletic's original Community software, including the worker-placement code, inference scripts, notebook and benchmark tools, and to its rights in the fine-tuned PPE weights, model modifications, documentation and example assets distributed with this release ("Materials"). It does not replace third-party licences or restrict independent rights in third-party materials.
+
+2. Limited permission
+Simuletic grants you a worldwide, royalty-free, non-exclusive, non-transferable and non-sublicensable licence to download, run, copy and modify the Materials solely for noncommercial research, education, experimentation and testing. An organisation, including a company, may perform an isolated internal technical evaluation solely to decide whether to obtain a commercial licence. Use only authorised data. Keep copies, modifications, fine-tuned variants and exports within the evaluating team and retain all notices. You may publish research findings, aggregate measurements and citations with credit to Simuletic. Direct other users to the original distribution for their own copy.
+
+3. Commercial use and distribution
+Separate written permission from Simuletic is required for any commercial use of the covered code or weights, including commercial pilots, production or operational monitoring, use in a product or service, paid consulting, client demonstrations, hosting for others, resale or redistribution. This also applies to the covered portions of derivative models, modified code and converted formats. You may not redistribute the Materials, except as independently permitted by applicable law or third-party terms. No trademark rights, endorsement or right to a future Pro model are granted.
+
+4. Safety and privacy
+This is an experimental computer vision system. It can miss people or assign equipment incorrectly. It is not certified safety equipment. Do not rely on it for automated safety, disciplinary or employment decisions. You are responsible for legal authority to use your inputs and for protecting personal information.
+
+5. Third-party components
+See NOTICE.md and Apache-2.0.txt. Third-party material remains available under its own applicable terms. These terms do not limit any rights you have under those licences or applicable mandatory law.
+
+6. Warranty, liability and termination
+To the maximum extent permitted by law, the Materials are provided as is, without any warranty, including accuracy, fitness for a particular purpose, non-infringement or merchantability. Simuletic excludes liability for damages arising from their use to the extent permitted by law. Your permission under this licence ends if you breach it. On termination, stop using and remove copies of the Materials except where retention is legally required or independently permitted.
+
+By using permissions granted here you accept these terms. For commercial use, customer deployments or redistribution, obtain a written licence from contact@simuletic.com.

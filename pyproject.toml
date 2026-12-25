@@ -1,0 +1,22 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "simuletic-ppe"
+version = "1.0.0"
+description = "PPE wear checks for colour CCTV. Noncommercial research and testing."
+readme = "README.md"
+license = "LicenseRef-Simuletic-PPE-Community-1.0"
+license-files = ["LICENSE", "NOTICE.md", "Apache-2.0.txt", "Upstream-RF-DETR.md", "BENCHMARKS.md"]
+requires-python = ">=3.11"
+dependencies = ["torch>=2.6", "torchvision>=0.21", "transformers==5.20.0", "numpy>=1.26", "scipy>=1.12", "opencv-python-headless>=4.10", "pillow>=10", "safetensors>=0.5", "huggingface-hub>=1.0"]
+
+[project.scripts]
+simuletic-ppe = "simuletic_ppe.__main__:main"
+simuletic-ppe-eval = "simuletic_ppe.benchmark:main"
+
+[project.urls]
+Homepage = "https://simuletic.com/models/ppe-detection-model"
+[tool.setuptools]
+packages = ["simuletic_ppe"]

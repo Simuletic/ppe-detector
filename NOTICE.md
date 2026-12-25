@@ -1,0 +1,12 @@
+# Attribution and component rights
+
+Simuletic PPE Community 1.0 · 25 December 2026
+
+Simuletic’s original code, fine-tuning contributions and bundled evaluation materials are supplied for noncommercial research and testing under [LICENSE](LICENSE). Commercial licensing covers the Community build on agreed terms. A separate Pro model is planned. It is not included.
+
+* **Base model** — [Roboflow RF-DETR Small](https://huggingface.co/Roboflow/rf-detr-small/tree/3bdc465063270f99769da5a1b4c00c68bd2d439d), [Apache 2.0](Apache-2.0.txt). See [upstream card](Upstream-RF-DETR.md). Simuletic replaced the classification head, used one training query group, fine-tuned weights and added a four-class configuration and threshold file. The original component remains under its upstream terms.
+* **Training images** — [Simuletic CCTV PPE](https://huggingface.co/datasets/Simuletic/cctv-ppe-compliance-detection-dataset) and selected Testcasque images through [Linh Vũ Duy, PPE v4](https://www.kaggle.com/datasets/linhvduy/ppe-v4-dataset), PPE-Unified source b, [Testcasque PPE detection](https://universe.roboflow.com/testcasque/ppe-detection-qlq3d), [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Images were selected, resized, augmented and classes remapped. Original training images are not distributed. These references imply no endorsement.
+* **Validation** — 107 selected [Construction-PPE](https://docs.ultralytics.com/datasets/detect/construction-ppe/) views for the release operating point. Evaluation-only camera sources are listed in [BENCHMARKS.md](BENCHMARKS.md). No third-party footage is bundled.
+* **Pose model** — Torchvision [Keypoint R-CNN ResNet-50 FPN COCO_V1](https://docs.pytorch.org/vision/stable/models/generated/torchvision.models.detection.keypointrcnn_resnet50_fpn.html) is obtained directly from PyTorch on first worker-level use or supplied locally by the user. It is unmodified and excluded from this release. Review its [separate terms](https://docs.pytorch.org/vision/stable/models.html) before use. The detector-only path skips that download.
+* **Dependencies** — Torch, Torchvision, Transformers, huggingface_hub, NumPy, OpenCV, SciPy and safetensors are installed separately under their own licences. No independent rights to upstream software or checkpoints are restricted by the Simuletic licence.
+* **Benchmark** — Nine AI-generated RGB scenes with Simuletic annotations. Detector training predates these scenes. They informed the placement logic and must be treated as development examples for that step.
