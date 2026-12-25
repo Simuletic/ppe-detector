@@ -1,10 +1,10 @@
-# Simuletic PPE Community
+# PPE Detection Model for Hard Hats & Safety Vests
 
-**Is the hard hat on the worker’s head, in their hand or on the bench?** Try the combined hard-hat and high-visibility vest detector on a colour CCTV frame. Inspect what the system linked to each worker and which decisions it left open.
+**Is the hard hat on a head, in a hand or on the bench?** The worker in orange is carrying a helmet. A colleague is wearing one. The red one belongs to neither. PPE Community 1.0 uses RF-DETR Small and a separate pose check to link hard hats and safety vests to workers on colour CCTV images.
 
 ![Selected predictions in a synthetic factory scene](assets/cover.jpg)
 
-[Commercial licensing](https://simuletic.com/contact?topic=Model%20access&model=ppe-detection-model) · [Benchmark details](BENCHMARKS.md) · [Run the notebook](PPE-Community.ipynb) · [Simuletic synthetic PPE data](https://simuletic.com/datasets/cctv-ppe-compliance-detection-dataset)
+[CCTV results](https://simuletic.com/models/ppe-detection-model#benchmarks) · [Test your camera](https://simuletic.com/guides/test-ppe-detection-on-cctv) · [Kaggle model](https://www.kaggle.com/models/simuletic/ppe-detector) · [Commercial licensing](https://simuletic.com/contact?topic=Model%20access&model=ppe-detection-model) · [Benchmark details](BENCHMARKS.md) · [Run the notebook](PPE-Community.ipynb) · [Simuletic synthetic PPE data](https://simuletic.com/datasets/cctv-ppe-compliance-detection-dataset)
 
 **Noncommercial research and testing only.** Both Simuletic’s original code and the fine-tuned Community weights require a separate written licence for commercial use. An isolated internal technical evaluation is allowed under [the Community licence](LICENSE). Contact [contact@simuletic.com](mailto:contact@simuletic.com?subject=PPE%20commercial%20licensing) before a customer pilot, product integration or operational deployment. Tell us your camera angle, lighting, vest colours and target hardware. Please leave identifiable footage out of your first email. Pro is planned. It has no published performance claims.
 
